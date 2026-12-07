@@ -14,6 +14,9 @@ I’m open to remote Backend and Full-Stack roles, and on-site or hybrid work in
 
 ## Selected projects
 
+### [ContextVault](https://github.com/irakli-ardia/contextvault)
+A retrieval workbench for technical documents. It compares keyword, vector, and hybrid search and returns answers with citations, or says so when the evidence is not enough. Built with Next.js, NestJS, and pgvector.
+
 ### [Voice Agent MCP](https://github.com/irakli-ardia/voice-agent-mcp)
 A TypeScript voice agent and MCP server. The same tools work with the OpenAI API and MCP clients, with input validation, permissions, time limits, and automated tests.
 
