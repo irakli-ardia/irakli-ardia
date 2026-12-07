@@ -2,11 +2,11 @@
 
 **Senior Backend / Full-Stack Engineer · Tbilisi, Georgia (UTC+4)**
 
-I’m a software engineer with 6+ years of experience. I build web applications with TypeScript, Node.js, React, and Next.js, with a strong focus on backend development.
+I’m a software engineer with almost 7 years of experience. I build web applications with TypeScript, Node.js, React, and Next.js, with a strong focus on backend development.
 
 I’ve worked with teams building mobile proxy, healthcare, insurance, and SaaS platforms. My work includes APIs, payments, dashboards, background jobs, and real-time features.
 
-I also build AI agents, MCP servers, and voice tools. I create custom Claude Code skills for planning, development, and code review, with project rules and automated checks.
+I also build AI agents, MCP servers, and voice tools. I create custom Claude Code skills for planning and pull request review, with project rules and automated checks.
 
 I’m open to remote Backend and Full-Stack roles, and on-site or hybrid work in Georgia.
 
@@ -40,4 +40,4 @@ A REST API for finding paths between services in the Train Ticket system. Includ
 
 ## Languages
 
-Georgian — Native · English — C1 · Russian — B2
+Georgian (native) · English (C1) · Russian (B2)
